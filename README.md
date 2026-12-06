@@ -4,16 +4,18 @@ Repositorio oficial de idiomas para ScriptHub.
 
 ## Idiomas configurados
 
-- `es`: Español — catálogo traducido.
-- `en`: English — catálogo fuente.
-- `it`: Italiano — estructura lista; traducción pendiente.
-- `de`: Deutsch — estructura lista; traducción pendiente.
-- `es-ES`: Español de España — adaptación incorporada.
-- `fr`: Français — traducción incorporada.
-- `pt-BR`: Português do Brasil — traducción incorporada.
-- `pt-PT`: Português de Portugal — tradução incorporada.
+- `es`: Español — catálogo fuente en español.
+- `en`: English — catálogo de referencia en inglés.
+- `it`: Italiano — traducción incorporada; revisión lingüística en curso.
+- `de`: Deutsch — traducción incorporada; revisión lingüística en curso.
+- `es-ES`: Español de España — adaptación incorporada; revisión lingüística en curso.
+- `fr`: Français — traducción incorporada; revisión lingüística en curso.
+- `pt-BR`: Português do Brasil — traducción incorporada; revisión lingüística en curso.
+- `pt-PT`: Português de Portugal — traducción incorporada; revisión lingüística en curso.
 
-Los catálogos conservan las secciones `exact`, `prefix` y `pattern`. Las claves corresponden a los textos originales en español. Se mantienen sin traducir los identificadores técnicos, nombres propios y algunas etiquetas compartidas. Italiano y alemán siguen pendientes de revisión y finalización.
+Los catálogos conservan las secciones `exact`, `prefix` y `pattern`. Las claves corresponden a los textos originales en español. Se mantienen sin traducir los identificadores técnicos, nombres propios y etiquetas cuyo uso es común en la interfaz.
+
+La revisión lingüística se realiza por separado de la validación estructural. Que un catálogo pase la validación JSON no significa que la traducción esté certificada por hablantes nativos.
 
 ## URL para ScriptHub
 

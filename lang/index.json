@@ -1,0 +1,34 @@
+[
+  {
+    "code": "es",
+    "name": "Español"
+  },
+  {
+    "code": "en",
+    "name": "English"
+  },
+  {
+    "code": "it",
+    "name": "Italiano"
+  },
+  {
+    "code": "de",
+    "name": "Deutsch"
+  },
+  {
+    "code": "es-ES",
+    "name": "Español de España"
+  },
+  {
+    "code": "fr",
+    "name": "Français"
+  },
+  {
+    "code": "pt-BR",
+    "name": "Português do Brasil"
+  },
+  {
+    "code": "pt-PT",
+    "name": "Português de Portugal"
+  }
+]
